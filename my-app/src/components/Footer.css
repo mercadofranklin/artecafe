@@ -1,0 +1,296 @@
+.footer {
+  background: linear-gradient(135deg, #8b6e1e 0%, #b38a5e 100%);
+  color: #b5d8e8;
+  position: relative;
+  margin-top: 4rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-contenido {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 3rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 3rem;
+}
+
+
+.footer-logo {
+  max-width: 350px;
+}
+
+.logo-texto {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  font-family: 'Playfair Display', serif;
+  position: relative;
+  display: inline-block;
+}
+
+.logo-texto::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #ffffff;
+}
+
+.footer-descripcion {
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+
+.footer-redes {
+  display: flex;
+  gap: 1rem;
+}
+
+.red-social {
+  width: 40px;
+  height: 40px;
+  background: rgba(212, 176, 140, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.red-social:hover {
+  background: #ffffff;
+  color: #2c1810;
+  transform: translateY(-3px);
+}
+
+
+.footer-titulo {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.footer-titulo::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: #d4b08c;
+}
+
+
+.footer-enlaces,
+.footer-horarios,
+.footer-contacto {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-enlaces li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-enlaces a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-enlaces a:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+
+.footer-horarios li {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dia {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.hora {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.nota {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+
+.footer-contacto li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.contacto-icono {
+  color: #ffffff;
+  font-size: 1.2rem;
+  min-width: 25px;
+}
+
+.footer-contacto span:last-child {
+  line-height: 1.4;
+}
+
+
+.footer-bottom {
+  background: #06e6ee;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(212, 176, 140, 0.2);
+}
+
+.footer-bottom-contenido {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.copyright {
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-legal a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer-legal a:hover {
+  color: #ffffff;
+}
+
+.separador {
+  color: #ffffff;
+}
+
+
+.btn-arriba {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 50px;
+  height: 50px;
+  background: #d4b08c;
+  color: #2c1810;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.btn-arriba:hover {
+  background: #e5c4a4;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.btn-arriba:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 968px) {
+  .footer-contenido {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .footer-logo {
+    grid-column: span 2;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-contenido {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-logo {
+    grid-column: span 1;
+  }
+
+  .footer-bottom-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-legal {
+    justify-content: center;
+  }
+
+  .btn-arriba {
+    bottom: 1rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .footer-horarios li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-contenido {
+    padding: 3rem 1rem 2rem;
+  }
+
+  .logo-texto {
+    font-size: 1.8rem;
+  }
+
+  .footer-titulo {
+    font-size: 1.1rem;
+  }
+}
